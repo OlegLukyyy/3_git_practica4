@@ -1,0 +1,8 @@
+¿Desde qué rama ejecutaste el comando git rebase main? ¿Por qué desde esa y no desde main?
+- Porque se pretendía unir esa rama a la rama de main. Al ser main la rama principal se le da prioridad.
+¿Por qué se ha producido el conflicto en notas.txt al hacer el rebase?
+- El conflicto se ha producido debido a la diferencia de ambas ramas en la línea 2, ambas sufrieron modificaciones respecto a su estado anterior al git add
+¿Qué habría pasado si hubieras borrado una de las versiones sin fijarte bien en el texto?
+- Podríamos haber perdido los datos en esa rama, siendo irreversibles.
+¿En qué se diferencia este caso de un conflicto de merge? (a nivel práctico, en lo que tú has tenido que hacer).
+- Merge mantiene estos últimos cambios pudiendo regresar a un commit anterior.
